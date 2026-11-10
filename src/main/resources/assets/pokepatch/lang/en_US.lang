@@ -66,7 +66,7 @@ lostera.quest4.desc=Not all who wonder are lost... only the ones without a map.%
 
 # Quest.5 - Natural Remedies
 lostera.quest5.name=Natural Remedies
-lostera.quest5.desc=Milk bottles are powerful cure-all potions able to rid the user of all status effects affecting them, including:%n%n§aPoison%n§9Wither%n§3Blindness%n§eNausea§r%n...and many others%n%n%n§8While not an actual potion, it is best to always have a dozen on hand to avoid any unexpected surprises.
+lostera.quest5.desc=Milk bottles are powerful cure-all potions able to rid the user of all status effects including:%n%n§aPoison%n§9Wither%n§3Blindness%n§eNausea§r%n...and many others%n%n%n§8While not an actual potion, it is best to always have a dozen on hand to avoid any unexpected surprises.
 
 # Quest.6 - Getting started with Tinker Construct
 lostera.quest6.name=Getting started with Tinker Construct
@@ -114,7 +114,7 @@ lostera.quest16.desc=This is a chef's best friend.%n%nThe recipe book show all t
 
 # Quest.17 - A Place To Call Home
 lostera.quest17.name=A Place To Call Home
-lostera.quest17.desc=A bed is the minimum standard of a home and it can be acquired with relative ease.%n%nGet yourself a bed.%n%nOnce you sleep in it, your spawn point will be set and in the unlikely event of death, you will be brought back to the comfort of your own home.%n%n§6Waystones §renable teleportation to other Waystones you have discovered.%n%nThese also act as beacons for §5Return Scrolls§r, a consumable that teleports you to the last used Waystone.§8%n%nRight click to activate a waystone and shift+right click to teleport to another known waystone.%n%n§r§lThis quest unlocks "Redstone Manual".
+lostera.quest17.desc=A bed is the minimum standard of a home and is acquired with relative ease.%n%nGet yourself a bed.%n%nOnce you sleep in it, your spawn point will be set and, in the unlikely event of death, you will be brought back to the comfort of your own home.%n%n§6Waystones §renable teleportation to other Waystones you have discovered.%n%nThese also act as beacons for §5Return Scrolls§r, a consumable that teleports you to the last used Waystone.§8%n%nRight click to activate a waystone and shift+right click to teleport to another known waystone.%n%n§r§lThis quest unlocks "Redstone Manual".
 
 # Quest.18 - Getting Started
 lostera.quest18.name=Getting Started
@@ -138,7 +138,7 @@ lostera.quest22.desc=NanoSuit is an armor set that provides providing 18 Armor p
 
 # Quest.23 - §4¬§r Crescent Hammer
 lostera.quest23.name=§4¬§r Crescent Hammer
-lostera.quest23.desc=A Crescent Hammer is a tool that can do lots of useful things with machines. %n%nFor example shift+right clicking a cable, conduit or anything similar will "break" it instantly. %n%nDon't worry, you will get it back. §l%n%nThis quest unlocks "Redstone Flux 101".
+lostera.quest23.desc=The Crescent Hammer is a useful tool capable of twisting blocks around §8(like slabs, stairs and chest)§r but more used to handle engineering contraptions.%n%nFor example shift+right clicking a machine, cable, conduit or anything similar will harvest it instantly.%n%n§lThis quest unlocks "Redstone Flux 101".
 
 # Quest.24 - Bigger Chests
 lostera.quest24.name=Bigger Chests
@@ -158,11 +158,11 @@ lostera.quest27.desc=Inside the Thaumonomicon is everything you need to know abo
 
 # Quest.28 - §2¬§r Mystical Botany
 lostera.quest28.name=§2¬§r Mystical Botany
-lostera.quest28.desc=Not many advancements were made in studying Mystical Flora.%n%nNo matter how long one waited they these plants just wouldn't grow. . .%n%nThat is until they were coaxed to grow from a §dMystical Petal§r using §eBonemeal§r!%n%n%nNow learning the ways of magic from mystical flora, you are given the §aLexica Botania§r.%n%nThis book translates whispers of knowledge from Mystical Flowers and records it for later reading.%n%n§8As you increase your mastery, the book will grow with you and unlock more secrets. %n%n%n§r§lThis quest unlocks "Force of Nature". 
+lostera.quest28.desc=Not many advancements were made in studying Mystical Flora.%n%nNo matter how long one waited they these plants just wouldn't grow. . .%n%nThat is until they were coaxed to grow from a §dMystical Petal§r using §eBonemeal§r!%n%n%nBy learning the ways of magic from mystical flora, you discover the §aLexica Botania§r.%n%nThis book translates whispers of knowledge from Mystical Flowers and records it for later reading.%n%n§8As you increase your mastery, the book will grow with you and unlock more secrets. %n%n%n§r§lThis quest unlocks "Force of Nature". 
 
 # Quest.29 - Minecraftian Literature
 lostera.quest29.name=Minecraftian Literature
-lostera.quest29.desc=Books are the most essential storage of knowledge and experience in both the figurative and literal sense:%n%n§6Book and Quill§r %nThese are your common pen and paper writable books that records your most important secrets.%n%n%n§dEnchantment Book§r%nThese are books written at an §5Enchantment Table§r.%n%nThey are capable of storing magical enchantments for the selective application of enchantments to items.
+lostera.quest29.desc=Books are the most essential storage of knowledge and experience in both the figurative and literal sense:%n%n§6Book and Quill§r %nThese are your common pen and paper writable books to record your most important secrets.%n%n%n§dEnchantment Book§r%nThese are books written at an §5Enchantment Table§r.%n%nThey are capable of storing magical enchantments for the selective application of enchantments to items at the Anvil.
 
 # Quest.30 - We Need To Go Deeper
 lostera.quest30.name=We Need To Go Deeper
@@ -182,11 +182,11 @@ lostera.quest33.desc=The Infusion of Otherwhere infuses the power of the End int
 
 # Quest.34 - A Vessel for Recollection
 lostera.quest34.name=A Vessel for Recollection
-lostera.quest34.desc=Upon vanquishing the residual consciousness of the unknown scholar, you are overwhelmed with information, perhaps memories of days past? %n%nHowever, all this information is too much and too convoluted, barely accessible in the first place! %n%nThe first step is to transfer the burden of knowledge into something other than one's brain. %n%nA book would be most ideal, but you are confident only an entire §6Bookshelf§r could contain such vast knowledge §8(and even then only barely)§r.
+lostera.quest34.desc=Upon vanquishing the residual consciousness of the unknown scholar, you are overwhelmed with too much and too convoluted information, barely accessible in the first place!%n%nThe first step is to transfer the burden of knowledge into something other than one's brain. %n%nA book would be most ideal, but you are confident nothing less than an entire §6Bookshelf§r could contain such vast knowledge.
 
 # Quest.35 - §5¬§r The Tome of Miracles
 lostera.quest35.name=§5¬§r The Tome of Miracles
-lostera.quest35.desc=This last step requires a magical wand to act as a medium between you and the bookshelf to transplant the knowledge.%n%nYour first wand may look shabby, but considering your lack of magical materials, that is to be expected.%n%nNow the next step should be a simple yet most crucial:%n%n§5Cast the spell from those memories onto a bookshelf using your newly built wand.§r%n%n%n§r§lThis quest unlocks "Thaumaturgy".
+lostera.quest35.desc=This last step requires the touch of a magical wand to act as a medium, transplanting the knowledge from you to the bookshelf.%n%nYour first wand may look shabby, but considering your lack of magical materials, that is to be expected.%n%nNow the next step should be a simple yet most crucial:%n%n§5Use your newly built wand onto a bookshelf to cast the spell from your memories .§r%n%n%n§r§lThis quest unlocks "Thaumaturgy".
 
 # Quest.36 - Charm of Keeping
 lostera.quest36.name=Charm of Keeping
@@ -194,7 +194,7 @@ lostera.quest36.desc=The Charm of Keeping is a small item resembling a lock. %n%
 
 # Quest.37 - §3¬§r Witch's Garden
 lostera.quest37.name=§3¬§r Witch's Garden
-lostera.quest37.desc=A Witch's garden differs from a normal garden in that its properties are as fascinating as the plants themselves.%n%nPerhaps strangest of all is the Mandrakes. %n%nIts roots twist in a somewhat humanoid fashion, resembling misshapen dolls with spindly limbs. %n%nMany practitioners insist that mandrakes scream when pulled up from the earth, and that their cries harm all within earshot.%n%nLittle did you know this rumour would prove true today.%n%n§5Will you pursue the magical art of witchcraft to control the natural magic present in this world and beyond?%n%n%n§r§lThis quest unlocks "Witchcraft".
+lostera.quest37.desc=A Witch's garden differs from a normal garden in that its properties are as fascinating as the plants themselves.%n%nPerhaps strangest of all are Mandrakes. %n%nIts roots twist in a somewhat humanoid fashion, resembling misshapen dolls with spindly limbs. %n%nMany practitioners insist that mandrakes scream when pulled up from the earth, and that their cries harm all within earshot.%n%n§5Will you pursue the magical art of witchcraft to control the natural magic present in this world and beyond?%n%n%n§r§lThis quest unlocks "Witchcraft".
 
 # Quest.38 - Personal Space
 lostera.quest38.name=Personal Space
@@ -518,7 +518,7 @@ lostera.quest117.desc=A catalogue of useful things!%n%nClick to subscribe!%n%n%n
 
 # Quest.118 - §9¬§r Forgecraft
 lostera.quest118.name=§9¬§r Forgecraft
-lostera.quest118.desc=The §lHammer§r is used to craft metal plates out of ingots and item casings out of plates.%n%n%n§lThis quest unlocks "Bronze Age".
+lostera.quest118.desc=The §lHammer§r is used to craft metal plates out of ingots and item casings out of plates.%n%nThese are the foundational components to spark the advent of a steam age.%n%n%n§lThis quest unlocks "Bronze Age".
 
 # Quest.119 - Quantum Immunity
 lostera.quest119.name=Quantum Immunity
@@ -726,7 +726,7 @@ lostera.quest169.desc=Raising your own bees may be the most intricate and most r
 
 # Quest.170 - Beealyzer
 lostera.quest170.name=Beealyzer
-lostera.quest170.desc=Rarely will you meet 2 bees that are exactly the same of each other.%nEach bee has a multitude of genetic traits that greatly affects their production and lifecycle. But where would you get that information?%n%nLuckily there is the new Beealyzer to help. It provides a non-invasive way to glean every last bit of information from your bees. %n%nJust provide a honey or honeydew drop to pacify the bee to have everything you ever wanted to know but were afraid to ask at your fingertips.%n%n%n§lPrincesses come in two flavours, §c§lIgnoble§r & §b§lPristine§r.%n%n§lThese refer to whether or not a Princess or Queen suffers from Genetic Decay§r:%n%n%n§c§lIgnoble Queens§r are unable to reproduce without making genome copying errors every generation and may be too frail to survive artificial methods of genetic modifications.%n%nAfter around 100 generations in captivity, these Queens have a §c2%% chance§r to undergo §4Mutation Meltdown§r every cycle.%n%n§7§oQueens suffering from Mutation Meltdown will §4§odie off without producing princesses§7.§r%n%n%n§b§lPristine Queens§r will always produce at least 1 princess after death.%n%n%n§r§nDrones cannot carry the Ignoble/Pristine trait.§8%n%nMutation Meltdown can be reduced by certain Bee Housing and Frames.%n%nIncreasing a mutation rate of any bee by more than 10x will genetically damage it.%n§r%n%n§lThis quest unlocks "Prize Breeds".
+lostera.quest170.desc=Rarely will you meet 2 bees that are exactly the same of each other.%nEach bee has a multitude of genetic traits that greatly affects their production and lifecycle. But where would you get that information?%n%nLuckily there is the new Beealyzer to help. It provides a non-invasive way to glean every last bit of information from your bees. %n%nJust provide a honey or honeydew drop to pacify the bee to have everything you ever wanted to know but were afraid to ask at your fingertips.%n%n%n§lPrincesses come in two flavours, §c§lIgnoble§r & §b§lPristine§r.%n%n§lThese refer to whether or not a Princess or Queen suffers from Genetic Decay§r:%n%n%n§c§lIgnoble Queens§r accumulated genetic damage every generation and may be too frail to survive artificial methods of genetic modifications.%n%n Once the genetic damage accumulated reaches critical level (around 100 generations in captivity), Queens have a §c2%% chance§r to undergo §4Mutation Meltdown§r every cycle causing them to §4§operish without producing any princess§r.%n%n%n§b§lPristine Queens§r will always produce at least 1 princess after death.%n%n%n§r§nDrones cannot carry the Ignoble/Pristine trait.§8%n%nMutation Meltdown can be reduced by certain Bee Housing and Frames.%n%nIncreasing a mutation rate of any bee by more than 10x will genetically damage it.%n§r%n%n§lThis quest unlocks "Prize Breeds".
 
 # Quest.171 - Premium Protection
 lostera.quest171.name=Premium Protection
@@ -1406,11 +1406,11 @@ lostera.quest339.desc=Reduces movement speed by §4-15%%§r.%n%n§bAmplifier Eff
 
 # Quest.340 - Dormant Boon
 lostera.quest340.name=Dormant Boon
-lostera.quest340.desc=Druidism is a school of magic that calls upon the duality of Nature itself.%n%nThrough understanding flora, you may gain knowledge of arcane secrets.%n%nThe first step into your journey is to discover and obtain insights on plants with magical influence.
+lostera.quest340.desc=Druidism is a school of magic that calls upon the duality of Nature itself.%n%nThrough understanding flora, you may gain knowledge of arcane secrets.%n%nThe first step into your journey is to discover and obtain insights on plants with magical influence.%n%nThey can be found in the wild or by breaking grass.
 
 # Quest.341 - Iron Chest
 lostera.quest341.name=Iron Chest
-lostera.quest341.desc=The Iron Chest is the next tier of chests.%n%nIt has 54 inventory slots, which is 9 more than the Copper Chest.§8§o%n%nUpgrades can also be used to upgrade existing chests to the next tiers while preserving its current inventory.
+lostera.quest341.desc=The Iron Chest is the top most popular pick for expanded chest.%n%nThis all-rounder boasts the perfect balance of capacity and affordability for everyday use.%n%nProviding a grand total of 54 total inventory slots, the Iron Chest offers an entire extra row of storage compared to its closest competitor, the Copper Chest.§8§o%n%nUpgrades can also be used to upgrade existing chests to the next tiers while preserving its current inventory.
 
 # Quest.342 - Wooden Pipe
 lostera.quest342.name=Wooden Pipe
@@ -1646,15 +1646,15 @@ lostera.quest399.desc=Portable Tanks store fluids, and can be used to transport 
 
 # Quest.400 - Diamond Chest
 lostera.quest400.name=Diamond Chest
-lostera.quest400.desc=The Diamond Chest is the high-end luxury chest.%nBoth elegant and practical, this the best choice for a storage device.%n%nIt has a generous 108 inventory slots, which is 36 more than the Gold Chest.§8%nNeed any more to be said?%n§r%nIt also comes with not 1 but 2 style options to choose from.%nTruly the most optimal storage solution!
+lostera.quest400.desc=The Diamond Chest is the high-end luxury chest.%nBoth elegant and practical, this the top performer of expanded chests.%n%nIt boasts a generous 108 inventory slots, 4 rows more than its predecessor, the Gold Chest.§8%nNeed any more to be said?%n§r%nIt also comes with not 1 but 2 style options to choose from.%nTruly the most optimal storage solution!
 
 # Quest.401 - Steel Chest
 lostera.quest401.name=Steel Chest
-lostera.quest401.desc=The Steel Chest is designed to meet the demands of heavy-duty use efficiently and affordably.%n%nBuilt for performance, the Steel Chest ensures your workspace stays efficient and clutter-free without breaking the bank.%n%nIt comes packed with 72 inventory slots (18 more than an Iron Chest), making it the solution of choice for industrial application.%n%nGet it while stock lasts!
+lostera.quest401.desc=The Steel Chest is designed to meet the demands of heavy-duty use efficiently and affordably.%n%nBuilt for performance, the Steel Chest ensures your workspace stays organized and clutter-free without breaking the bank.%n%nIt comes packed with 72 inventory slots (2 rows more than an Iron Chest), making it the solution of choice for industrial application.%n%nGet it while stock lasts!
 
 # Quest.402 - Gold Chest
 lostera.quest402.name=Gold Chest
-lostera.quest402.desc=The Gold Chest is the most popular selection luxury chest.%nWith its timeless style, this industry leading product is especially loved by our magically talented customers.%n%nIt comes elegantly equipped with 81 spacious inventory slots, 9 more than the Silver Chest.%n%nA timeless must-have piece of history!
+lostera.quest402.desc=The Gold Chest is the most popular selection luxury chest.%nWith its timeless style, this industry leading product is especially loved by our magically talented customers.%n%nIt comes elegantly equipped with 81 spacious inventory slots, an entire extra row of storage more than the Steel Chest.%n%nA timeless must-have piece of history!
 
 # Quest.403 - Crystal Chest 
 lostera.quest403.name=Crystal Chest 
@@ -1662,15 +1662,15 @@ lostera.quest403.desc=The Crystal Chest are collectors' top choice for displayin
 
 # Quest.404 - Obsidian Chest
 lostera.quest404.name=Obsidian Chest
-lostera.quest404.desc=Protect yourself against every eventuality. Get the product that was put together with all major crisis scenarios in mind.%n%nThe Obsidian Chest is the doomsayers' preferred method of storage.%n%nSame as a Diamond Chest but completely blast resistant.%n%nCreepers lurking around?%nNuclear warfare imminent?%n%nThe Obsidian Chest will keep your goods safe! 
+lostera.quest404.desc=Looking to protect your goods from against domestic accidents, industrial meltdowns and even magical happenstance?%nWe have the product put together with all major crisis in mind.%n%nThe Obsidian Chest is the doomsayers' preferred method of storage.%n%nSame as a Diamond Chest but completely blast resistant.%n%nCreepers lurking around?%nNuclear warfare imminent?%n%nThe Obsidian Chest will keep your goods safe! 
 
 # Quest.405 - Trash Can
 lostera.quest405.name=Trash Can
-lostera.quest405.desc=The Trash Can permanently dispose of all items put into it. §8%n%nCan also be made into a Fluid Trash Can or Energy Trash Can.
+lostera.quest405.desc=The Trash Can is a storage that instantlyand permanently disposes of all items put into it. §8%n%nCan also be made into a Fluid Trash Can or Energy Trash Can.
 
 # Quest.406 - Dirt Chest
 lostera.quest406.name=Dirt Chest
-lostera.quest406.desc=Ever wished for a single inventory space camouflage chest to hide your secret stash of dirt?%n%nMe neither...%n%nI'm sure you'll find a use for it.
+lostera.quest406.desc=The Dirt Chest is a statement of poverty.%n%nIt has barely enough storage space for a single stack of items and the exclusive ability to hold dirt, and dirt only.%n%nA perfect choice for those who want to show for all the dirty deeds they've done, were done dirt cheap too.
 
 # Quest.407 - Ender Chest
 lostera.quest407.name=Ender Chest
@@ -1686,47 +1686,47 @@ lostera.quest409.desc=The Ender Pouch offers remote access to any Ender Chest it
 
 # Quest.410 - Disk Rack
 lostera.quest410.name=Disk Rack
-lostera.quest410.desc=The Disc Rack can store up to 9 discs, including music discs and computer craft floppy disks. %n§8Dinner plates also work in the disc rack.§r%n%nRight click with a disc in hand to add to that slot, shift-click a disc with an empty hand to remove that disc. %n%n§8Disc racks can be rotated on the wall by right clicking with a screw gun or the hand drill. %nSneak right-clicking will rotate the disc rack on the floor and ceiling.
+lostera.quest410.desc=The Disc Rack is a storage that can hold up to 9 discs, including music discs and computer craft floppy disks. %n§8Dinner plates also work in the disc rack.§r%n%nRight click with a disc in hand to add to that slot, shift-click a disc with an empty hand to remove that disc. %n%n§8Disc racks can be rotated on the wall by right clicking with a screw gun or the hand drill.%n%nSneak right-clicking will rotate the disc rack on the floor and ceiling.
 
 # Quest.411 - Tool Rack
 lostera.quest411.name=Tool Rack
-lostera.quest411.desc=The Tool Rack is used to store tool items. %n%nIt has a total capacity of 4 tools. %n%nTools can be added/removed from Tool Racks using right-click.
+lostera.quest411.desc=The Tool Rack is used to store tool items. %n%nIt can store up to 4 tools that can be added or removed using a right-click.
 
 # Quest.412 - Display Case
 lostera.quest412.name=Display Case
-lostera.quest412.desc=The Display Case is used to showcase and store items behind a display. Its interior fabric can be replaced by right clicking with any colored carpet. %n%nThe case door can be opened by shift-clicking with an empty hand. %nIt must be open in order to access the case. %n%nRight clicking an opened case will place or pick up the item in the case. %n%n§8§oThe Display Case interior can be colored by right clicking the case (while open) with any colored Minecraft Carpet.%n%nRight-clicking the case with the Screw Gun while the case is open or breaking it will remove the carpet.
+lostera.quest412.desc=The Display Case is used to showcase and store items behind a glass panel.%n%nIts fabric color can be replaced by right clicking with any colored carpet while open. %n%nThe case door can be opened by shift-clicking with an empty hand. %nIt must be open in order to access the case. %n%nRight clicking an opened case will place or pick up the item in the case. %n%n§8§oRight-clicking the case with the Screw Gun while the case is open or breaking it will remove the carpet.
 
 # Quest.413 - Shelf
 lostera.quest413.name=Shelf
-lostera.quest413.desc=The Wooden Shelf is used to store and showcase items. %n%nRight-clicking the Shelf with any Block or Item will put it on the shelf. Right clicking an item or block that is on the Shelf will cause that item or block to pop off. %n%n§8§oSneak clicking with an empty hand will open the GUI.
+lostera.quest413.desc=The Wooden Shelf is used to store and showcase general items. %n%nRight click to place or remove items to and from a shelf. %n%n§8§oSneak clicking with an empty hand will open the GUI.
 
 # Quest.414 - Potion Shelf
 lostera.quest414.name=Potion Shelf
-lostera.quest414.desc=The Potion Shelf is used to store and showcase your potions.%n%nEach shelf can store up to 4 different potions to a total of 12 potions. %n%nRight click to store. %nShift-Right click with an empty hand to take the potion you are looking at.
+lostera.quest414.desc=The Potion Shelf is used to store and showcase your potions.%n%nEach shelf can store up to 4 different potions to a total of 12 potions. %n%n§oRight click to store. %nShift-Right click with an empty hand to take the potion you are looking at.
 
 # Quest.415 - Book Shelf
 lostera.quest415.name=Book Shelf
-lostera.quest415.desc=The Bookcase is used to store books. %n%nBooks can be placed directly in the Bookcase by right-clicking with an acceptable book on an empty slot. %n%nRight clicking the Bookcase without an accepted book or with an empty hand will open the its GUI instead.%n%n§8§oThe Bookcase can be used as an alternative to the vanilla Bookshelf for enchanting purposes, where a full Bookcase will function as two Bookshelves, and a half-full Bookcase will function as only one Bookshelf.
+lostera.quest415.desc=The Bookcase is used to store books. %n%nBooks can be placed directly in the Bookcase by right-clicking on an available empty slot. %n%nRight clicking the Bookcase without an accepted book or with an empty hand will open the its GUI instead.%n%n§8§oThe Bookcase can be used as an alternative to the vanilla Bookshelf for enchanting purposes, counting as 2 bookshelves at full capacity or one bookshelf at half capacity.
 
 # Quest.416 - Desk
 lostera.quest416.name=Desk
-lostera.quest416.desc=The Desk is used to store but also read books.%n%nBooks can be placed directly on the Desk by right-clicking with a book either at the front center space to add an open book, or one of the back 2 corners to add a book to the stack. %n%nDepending on what takes up the open book slot, right-clicking on the open book allows you to read the book. %n§8§oFor example, placing a Book and Quill in the open book slot and right-clicking will allow the user to edit from the Desk. The current page the player has the book open to is also saved.§r%n%n%nThe Desk can store 4 books on the left stack, 4 books on the right stack, and one book in the front for a total of 9 books.
+lostera.quest416.desc=The Desk is used to store and access books.%n%nBooks are placed directly on the Desk by right-clicking either at the front center space to add an open book, or one of the back 2 corners to add a book to the stack. %n%nRight-clicking on the open book allows you to directly read it. %n§8§oFor example, placing a Book and Quill in the open book slot and right-clicking will allow the user to edit from the Desk.%nThe current page the player has the book open to is also saved.%n%n%nThe Desk can store up to 4 books on the left stack, 4 books on the right stack, and one book in the front for a total of 9 books.
 
 # Quest.417 - Armor Stand
 lostera.quest417.name=Armor Stand
-lostera.quest417.desc=The Armor Stand is used to store a set of Armor.%n%nYou can add Armor to the stand by holding the piece of Armor in their hand and aiming at the desired slot.%n%nYou can also swap worn Armor with Armor on the Stand by sneak right-clicking on the Armor stand on the desired piece.%n%n§8§oIf a redstone signal is applied to the stand, sneak clicking on the armor stand will swap your entire set of armor.
+lostera.quest417.desc=The Armor Stand is used to showcase sets of Armor.%n%nYou can add armor pieces to the stand by holding and applying it to the desired slot.%n%nYou can also swap worn Armor with Armor on the Stand by sneak right-clicking on the Armor stand on the desired piece.%n%n§8§oIf a redstone signal is applied to the stand, sneak clicking on the armor stand will swap your entire set of armor.
 
 # Quest.418 - Sword Pedestal
 lostera.quest418.name=Sword Pedestal
-lostera.quest418.desc=The Sword Pedestal showcases any sword, and emits a redstone signal when a sword is present.%n%nCan be created with any color wool or can be dyed after creation to any of the 16 Minecraft colors.
+lostera.quest418.desc=The Sword Pedestal is used to showcases any sword it is given.%n%nCan be created with any color wool or can be dyed after creation to any of the 16 Minecraft colors.%n%nWhile a sword is present, it will also emit a redstone signal.
 
 # Quest.419 - Drawer
 lostera.quest419.name=Drawer
-lostera.quest419.desc=The Basic Drawer can hold up to 32 stacks of 1-4 items.§8§o%nThe number chests used in the recipe determine the number of items accepted.%n%n§rRight click with an item in hand to add the stack to its inventory.%nDouble right click to add all matching items in your inventory to the Drawer.%n%nLeft click to pick up a single item.%nShift left Click to pick up a single stack. 
+lostera.quest419.desc=The Basic Drawer is an inventory that holds up to 32 stacks of 1-4 items.§8§o%nThe number chests used in the recipe determine the number of items accepted.%n%n§rRight clicking with an item to adds its whole stack to its inventory.%nDouble right click adds all matching items in your inventory to the Drawer.%n%nLeft clicking picks up a single item.%nShift left click picks up a whole stack. 
 
 # Quest.420 - Drawer Controller
 lostera.quest420.name=Drawer Controller
-lostera.quest420.desc=The Drawer Controller is an advanced inventory routing block and the heart of a §6Drawer Network§r.%n%nA Drawer Network is a group of drawers managed by a single Drawer Controller.%nDrawer Controllers only interact with drawers that are connected (touching) either each other or with Trim Blocks.§r%n%nBy interfacing with a controller, the entire network of drawers can be interacted with as a single large inventory.%n%nAny items inserted into the Drawer Controller will be sent into the appropriate drawer in the network.%n%nUsing a Drawer Key on a controller will affect all connected drawers on the network.%n%n§8When items are inserted into a controller, drawer slots are searched with the following priorities:%n%n1) Look for any drawers that are locked and contain the same item.%n2) Look for any drawers that are locked and have a §lVoid upgrade§r§8 & contain the same item.%n3) Look for any drawers that are unlocked and contain the same item.%n4) Look for any drawers that are unlocked and have a void upgrade and contain the same item.%n5) Look for any drawers that are unlocked and are empty.
+lostera.quest420.desc=The Drawer Controller is an advanced inventory routing block and the heart of a §6Drawer Network§r.%n%nA Drawer Network is a group of drawers managed by a single Drawer Controller.%nDrawer Controllers interact with any drawers that touch them directly, as well as drawers connected through Trim Blocks or Storage Drawers that are already connected to the controller.§r%n%nBy interfacing with a controller, the entire network of drawers can be interacted with as a single large inventory.%n%nAny items inserted into the Drawer Controller will be sent into the appropriate drawer in the network.%n%nUsing a Drawer Key on a controller will affect all connected drawers on the network.%n%n§8When inserting items into a controller, drawer slots are searched with the following priorities:%n%n1) Look for any drawers that are locked and contain the same item.%n2) Look for any drawers that are locked and have a §lVoid upgrade§r§8 & contain the same item.%n3) Look for any drawers that are unlocked and contain the same item.%n4) Look for any drawers that are unlocked and have a void upgrade and contain the same item.%n5) Look for any drawers that are unlocked and are empty.
 
 # Quest.421 - Controller Slave
 lostera.quest421.name=Controller Slave
@@ -1734,39 +1734,39 @@ lostera.quest421.desc=The Controller Slave is used to automatically insert items
 
 # Quest.422 - Framing Table
 lostera.quest422.name=Framing Table
-lostera.quest422.desc=The Framing Table is used to combine a Framed Drawer with any block, applying its look to it and creating a unique design. %n%nYou are able to customize:%n%n-Inner Side%n-Outer Side %n-Borders 
+lostera.quest422.desc=The Framing Table allows the customization of Framed Drawers by combining it with any block, applying its texture to one of its parts to create a unique design. %n%nYou are able to customize:%n%n-Inner Side%n-Outer Side %n-Borders 
 
 # Quest.423 - Keys
 lostera.quest423.name=Keys
-lostera.quest423.desc=There are 4 available keys to manage, hide or protect your Drawers:%n%n§6Drawer Key:§r%nUsed to lock drawers to the item currently inside it; %n§8§oThe drawer will be whitelisted to that item even when 0 copies are inside; other items will be unable to overwrite the Drawer's filter.§r%n%n§3Concealment Key§r%nUsed to show or hide the contents of a drawer. The Drawer can still be interacted with.%n%n§cPersonal Key§r%nUsed to allow or disallow other players from being able to interact with the Drawer;%n§8§oThe Drawer can still be interacted with by machines.%n%n§r§4Personal Key§r §5(COFH)§r%nAllow interaction only from players in your CoFH friend lists.%n§8§oThe COFH friend list is managed using he command "/cofh friend".%nThe Drawer can still be interacted with by machines.
+lostera.quest423.desc=Keys are used to apply additional properties to manage, hide or secure your Drawers:%n%n§6Drawer Key:§r%nUsed to lock drawers to the item currently inside it; %n§8§oThe drawer will be whitelisted to that item even when 0 copies are inside; other items will be unable to overwrite the Drawer's filter.§r%n%n§3Concealment Key§r%nUsed to show or hide the contents of a drawer. The Drawer can still be interacted with.%n%n§cPersonal Key§r%nUsed to allow or disallow other players from being able to interact with the Drawer;%n§8§oThe Drawer can still be interacted with by machines.%n%n§r§4Personal Key§r §5(COFH)§r%nAllow interaction only from players in your CoFH friend lists.%n§8§oThe COFH friend list is managed using he command "/cofh friend".%nThe Drawer can still be interacted with by machines.
 
 # Quest.424 - Compacting Drawer
 lostera.quest424.name=Compacting Drawer
-lostera.quest424.desc=Compacting Drawers auto-convert compressible items. %n%nInstead of manually crafting and uncrafting between gold blocks, ingots, and nuggets, the drawer will store every form of the item, and let you insert or remove the material in any of the shown forms.%n%nThe compacting behaviour applies to any item with a compressed recipe, including redstone, glowstone, wheat, and many others.
+lostera.quest424.desc=The Compacting Drawer auto-converts compressible items. %n%nInstead of manually crafting and uncrafting between gold blocks, ingots, and nuggets, the drawer will store every form of the item, and let you insert or remove the material in any of the shown forms.%n%nThe compacting behaviour applies to any item with a compressed recipe, including redstone, glowstone, wheat, and many others.
 
 # Quest.425 - Packing Tape
 lostera.quest425.name=Packing Tape
-lostera.quest425.desc=The Packing Tape is used to pack up drawers, allowing it to be broken and picked up without spilling its contents. %n%nThe drawer will be unpacked once placed down.
+lostera.quest425.desc=The Packing Tape allows to pack up drawers, allowing it picked up without spilling its contents but preventing them from being taking out or inserting items.%n%nThe drawer is then unpacked upon being placed down, functioning again as usual.
 
 # Quest.426 - Upgrade Template
 lostera.quest426.name=Upgrade Template
-lostera.quest426.desc=The Upgrade Template is a component used for all other Drawer Upgrades.%n%nMade by surrounding a drawer with sticks in a crafting grid.
+lostera.quest426.desc=The Upgrade Template is used in the creation of all Drawer Upgrades.%n%nThese components, when applied on a drawer, can improve its stats or even add entirely new features to it.%n%nMade by surrounding a drawer with sticks in a crafting grid.
 
 # Quest.427 - Status Upgrade
 lostera.quest427.name=Status Upgrade
-lostera.quest427.desc=The Status Upgrade is used to show the amount of an item stored in the Drawer. %n%nThe §cStatus Upgrade I§r will add a bar that light up when full capacity is reached.%nThe §4Status Upgrade II §rwill add a bar that will gradually fill as it gets filled.  
+lostera.quest427.desc=The Status Upgrade is used to show the amount of an item stored in the Drawer. %n%nThe §cStatus Upgrade I§r adds a bar that light up when full capacity is reached.%nThe §4Status Upgrade II §r adds a bar that gradually fills as available space decreases. 
 
 # Quest.428 - Storage Upgrades
 lostera.quest428.name=Storage Upgrades
-lostera.quest428.desc=These Upgrades will increase the capacity of the Drawer.%n%nIt can be applied by right-clicking with it on a Drawer or placed manually in the Drawer's GUI. %n%nIt can be removed through the GUI. %n%n§4§nUpgrades stack additively with each other.§r §8(Very OP)
+lostera.quest428.desc=Storage Upgrades are used to increase the capacity of the Drawer.%n%nIt can be applied by right-clicking with it on a Drawer or placed manually in the Drawer's GUI. %n%nIt can be removed through the GUI. %n%n§4§nUpgrades stack additively with each other.§r §8(Very OP)
 
 # Quest.429 - Void Upgrade
 lostera.quest429.name=Void Upgrade
-lostera.quest429.desc=Any items entering a full capacity Drawer with this Upgrade will be deleted.
+lostera.quest429.desc=Drawers with the Void Upgrade will continue to accept items even when full, discarding items exceeding their storage capacity.%n%n Especially useful when prevent any item overflow.
 
 # Quest.430 - Redstone Upgrade
 lostera.quest430.name=Redstone Upgrade
-lostera.quest430.desc=This Upgrades outputs redstone based on the capacity of the drawer.%n%nThe §cRedstone Upgrade§r will indicate the overall capacity of the drawer. (Redstone level 0 to 15).§8§o%nEmpty = 0, Full = 15%n§r%nThe §cRedstone §4§lMax§r will do the same but will only look at the highest item level of a drawer, ignoring all others.%n%nThe §cRedstone §4§lMin§r, once again, will do the same but only reads the smallest quantity item in the drawer.%n%n§8§oIf you are using the full size 1 item drawer, there is no difference between them. If you are using a 2/4 item drawer, then there is a difference in how the Redstone level is outputted.
+lostera.quest430.desc=This Upgrades outputs redstone based on the capacity of the drawer.%n%nThe §cRedstone Upgrade§r will indicate the overall capacity of the drawer. (Redstone level 0 to 15).§8§o%nEmpty = 0, Full = 15%n§r%nThe §cRedstone §4§lMax§r does so but only look at the highest item quantity of a drawer, ignoring all others.%n%nThe §cRedstone §4§lMin§r does the same but only reads the smallest quantity item in the drawer, ignoring all othersa.%n%n§8§oIf you are using the full size 1 item drawer, there is no difference between them.
 
 # Quest.431 - Transfer Node
 lostera.quest431.name=Transfer Node
@@ -2158,15 +2158,15 @@ lostera.quest527.desc=The XP drain is used to extract experience from a player.%
 
 # Quest.528 - Auto Anvil
 lostera.quest528.name=Auto Anvil
-lostera.quest528.desc=The Auto Anvil functions much like a vanilla Anvil, but it can be fully automated. %n%nUnlike a regular anvil, this anvil requires§a Liquid Experience§r as a fuel.%n%nThe Auto Anvil can be configured to draw experience from a Tank using the "auto drink" setting. %n%nAnother setting allows for automatically pulling input items from a nearby inventory, and a final setting allows for automatically ejecting finished items into a nearby container. %n%nAll 3 settings can be set to work with certain sides of the block.
+lostera.quest528.desc=The Auto Anvil functions much like a vanilla Anvil, but that it can be fully automated. %n%nUnlike a regular anvil, this anvil requires§a Liquid Experience§r as a fuel.%n%nIt possesses the same settings as the Auto-Enchanter (Drink XP, Item injection and item ejection) but with the addition of a Enchantment Book injection, allowing it to extract enchanting books from inventories in the defined adjacent side.
 
 # Quest.529 - Auto Enchanting Table
 lostera.quest529.name=Auto Enchanting Table
-lostera.quest529.desc=The Auto Enchantment Table is an enchantment table that can be fully automated. %n%nUnlike a regular Enchantment Table, it requires§a Liquid Experience§r as a fuel.%n%nThe Auto Enchantment Table can be configured to draw experience from a Tank using the "auto drink" setting. %n%nAnother setting allows it to automatically pull input items from a nearby inventory, and a final setting allows it to automatically eject finished items into a nearby container. %n§8%nAll 3 settings can be set to work with certain sides of the block.
+lostera.quest529.desc=The Auto Enchantment Table is an enchantment table that can be fully automated. %n%nUnlike a regular Enchantment Table, it requires§a Liquid Experience§r as a fuel.%n%nThe Auto Enchantment Table can be configured to draw experience from a Tank using the "auto drink" setting. %n%nIts other settings allows it to automatically pull enchantable items from nearby inventory, and specify a destination  where to automatically eject finished items. %n§8%nAll 3 settings can be set to work with the same sides of the block.
 
 # Quest.530 - XP Bottler
 lostera.quest530.name=XP Bottler
-lostera.quest530.desc=The XP Bottler is used simply to create Bottle o' Enchanting potions, by storing§a Liquid Experience§r in a Glass Bottle. %n%nGlass Bottles will slowly fill up with the liquid experience stored in its internal liquid buffer.
+lostera.quest530.desc=The XP Bottler is used simply to create Bottle o' Enchanting potions by storing §aLiquid Experience§r in a Glass Bottle. %n%nAny Glass Bottles  placed within it will slowly fill up with the liquid experience from its internal liquid buffer.
 
 # Quest.531 - Toaster
 lostera.quest531.name=Toaster
@@ -3941,7 +3941,7 @@ lostera.quest973.desc=This Card adds capacity to the config inventory of the §b
 
 # Quest.974 - Metallurgy
 lostera.quest974.name=Metallurgy
-lostera.quest974.desc=The surface, while it provides food and wood, it does not have the materials necessary for your needs.%n%nYou need to go deeper to mine for some basic materials.
+lostera.quest974.desc=The surface, while it provides plenty of resources, it does not have the materials necessary for all your needs.%n%nYou need to go deeper to mine for some basic materials.
 
 # Quest.975 - Pechs
 lostera.quest975.name=Pechs
@@ -4121,7 +4121,7 @@ lostera.quest1018.desc=Luminators are stylish-looking lamps that emit light when
 
 # Quest.1019 - Not Enough Items
 lostera.quest1019.name=Not Enough Items
-lostera.quest1019.desc=This is a guide on how to browser crafting recipes for the majority of the items in game.%n%nTo search an item, you can simply type its name on the search box under your inventory. %nYou can also type §d@modname§r to search for items from that mod.%n%nDouble clicking the search bar will hide any item in your inventory that does not match the search box.%n%n§lImportant Keys:%n§rHover over an item and press to:%n%n§4"R" - See crafting recipe%n§9"U" - See crafting usage%n§a"A" - Bookmark item or remove item from bookmark%n%n§6"T" - Search for item in nearby storage.%n%n§4"R"§r & §9"U"§r shows all the ways to craft or use that item, be it with a Crafting Bench, Furnace, Brewing Stand and other.%n%nBe sure to scroll through all the options when you search for something.%n%n§8"Backspace" will send you back to the previous viewed recipe.%n"O" will hide/unhide the item browsing tabs.
+lostera.quest1019.desc=This is a guide on how to use the item browser feature to explore crafting recipes for the majority of the items in game.%n%nTo search for item, you can simply type its name on the search box under your inventory. %nYou can also type §d@modname§r to search for items from that mod.%n%nDouble clicking the search bar will hide any item in your inventory that does not match the search box.%n%n§lImportant Keys:%n§rHover over an item and press to:%n%n§4"R" - See crafting recipe%n§9"U" - See crafting usage%n§a"A" - Bookmark item or remove item from bookmark%n%n§6"T" - Search for item in nearby storage.%n%nBe sure to scroll through all the options when you search for something.%n%n§8"Backspace" will send you back to the previous viewed recipe.%n"O" will hide/unhide the item browsing tabs.
 
 # Quest.1020 - Industrial Suit
 lostera.quest1020.name=Industrial Suit
@@ -7592,7 +7592,7 @@ lostera.quest1886.desc=§kLorem ipsum dolor sit amet, consectetur adipiscing eli
 
 # Quest.1887 - Village Trading
 lostera.quest1887.name=Village Trading
-lostera.quest1887.desc=Emeralds are rare and elusive gems commonly used as currency by villagers.%n%nYou can readily obtain these from trading with nearby villagers.%n%nSuccessfully trading with villagers will also increase their professional level §8(indicated by their badge color)§r and expand their offers.%n%nThe type of merchandise they have available to sell vastly depends based on the their profession.
+lostera.quest1887.desc=Emeralds are rare and elusive gems commonly used as currency by villagers.%n%nYou can readily obtain these from trading at villages.%n%nSuccessfully trading with villagers will also improve their professional level §8(indicated by their badge color)§r and expand their offers.%n%nThe type of merchandise they have available to sell vastly depends based on the their profession.
 
 # Quest.1888 - After Dark
 lostera.quest1888.name=After Dark
@@ -9612,15 +9612,15 @@ lostera.quest2391.desc=The Ender Compendium contains secret information about th
 
 # Quest.2392 - Drop Filter
 lostera.quest2392.name=Drop Filter
-lostera.quest2392.desc=The Drop Filter allows you to manage which items you want to avoid picking up.%n%nPlacing an §eItem Filter§r in it will specify the items the drop filter will not accept. %n%n§8Just having it anywhere in your inventory will make it work.
+lostera.quest2392.desc=The Drop Filter allows you to prevent certain items from being picked up into your inventory.%n%nPlacing any item into the §eItem Filter§r in it will specify which items you will not pick up. %n%n§8Just having it anywhere in your inventory will make it work.
 
 # Quest.2393 - Void Stone
 lostera.quest2393.name=Void Stone
-lostera.quest2393.desc=A portable device that sends items placed within it somewhere else, never to be seen again.
+lostera.quest2393.desc=A portable device that makes all items stored within it instantly disappear, never to be seen again.
 
 # Quest.2394 - Voiding Drop Filter
 lostera.quest2394.name=Voiding Drop Filter
-lostera.quest2394.desc=The combination of the Drop Filter and Void stone, for voiding items you do not want to pick up.%n%nPlacing an §eItem Filter§r in it will specify the items the drop filter will not accept and void as a consequence. %n%n§8Just having it anywhere in your inventory will make it work.
+lostera.quest2394.desc=The combination of the Drop Filter and Void stone, for voiding items you do not want to pick up.%n%nPlacing an §eItem Filter§r in it will specify the items the drop filter will be made to disappear instead of being picked. %n%n§8Just having it anywhere in your inventory will make it work.
 
 # Quest.2395 - Drums
 lostera.quest2395.name=Drums
@@ -9648,7 +9648,7 @@ lostera.quest2400.desc=The Painting Press prints paintings to canvases to be dis
 
 # Quest.2401 - Atlas
 lostera.quest2401.name=Atlas
-lostera.quest2401.desc=The Atlas is a book that display maps, create new maps and automatically select the map that shows your location on a chosen zoom level.%n%n§lThe Atlas also works with the Map Frames:§r%n%n-Sneak-right clicking an empty Map Frame will make a copy of the Atlas' currently selected map and place it on the Map Frame with all of its waypoints §8(Requires blank maps)§r.%n%n-Sneak right-clicking a Map Frame with a map, will get the Atlas to find and display a matching map or, if no map is found, will make a copy of the map in the Map Frame along with any waypoints §8(Requires blank maps)§r.%n%n-If the atlas contains a copy of a map in a map frame and you sneak right-click the map, a menu will open and let you copy and update the set of waypoints either on the map frame or in the atlas.%n%n%nThe Atlas can be upgraded to the Eternal Atlas so that, when you die, you will be provided with an §cEternal Compass§r leading you back to your point of death to recover it.
+lostera.quest2401.desc=The Atlas is a book that display maps from your hands, create new maps and automatically select the map that shows your current location on a chosen zoom level.%n%n§lThe Atlas also works with the Map Frames:§r%n%n-Sneak-right clicking an empty Map Frame will make a copy of the Atlas' currently selected map and place it on the Map Frame with all of its waypoints §8(Requires blank maps)§r.%n%n-Sneak right-clicking a Map Frame with a map, will get the Atlas to find and display a matching map or, if no map is found, will make a copy of the map in the Map Frame along with any waypoints §8(Requires blank maps)§r.%n%n-If the atlas contains a copy of a map in a map frame and you sneak right-click the map, a menu will open and let you copy and update the set of waypoints either on the map frame or in the atlas.%n%n%nThe Atlas can be upgraded to the Eternal Atlas so that, when you die, you will be provided with an §cEternal Compass§r leading you back to your point of death to recover it.
 
 # Quest.2402 - Stockroom Catalogue
 lostera.quest2402.name=Stockroom Catalogue
@@ -9656,11 +9656,11 @@ lostera.quest2402.desc=The Stockroom Catalog allows you to track the contents of
 
 # Quest.2403 - Labels
 lostera.quest2403.name=Labels
-lostera.quest2403.desc=Labels are small frames that can showcase up to 3 items.%n%nIt is most often used on storage devices to label their contents.%n%nIt can be shift-right clicked with an empty hand to add or remove up to 3 items into it.
+lostera.quest2403.desc=Labels are small frames that can showcase up to 3 items.%n%nIt is most often used on storage devices to label their contents.%n%nIt can be shift-right clicked with an empty hand to add or remove items into it.
 
 # Quest.2404 - Map Frames
 lostera.quest2404.name=Map Frames
-lostera.quest2404.desc=Map Frames are block that hold and display maps, capable of connecting to one another to create large scale connected maps. %n%nUsing the §cDrafting Compass§r, you can add waypoints that can be named, and will determine and store the real world coordinates based on the map. %n%nWaypoints can then be selected with the §6Waypoint Compass§r to lead the holder to that location in the world.§8%n%nMaps can be rotated by sneak-clicking with an empty hand. %nMaps can be removed by right clicking with a screw gun.
+lostera.quest2404.desc=Map Frames hold and display maps, capable of connecting to one another to create large scale connected maps. %n%nUsing the §cDrafting Compass§r, you can add waypoints that can be named, and will record the real world coordinates based on the map. %n%nWaypoints can then be selected with the §6Waypoint Compass§r to load the recorded coordinates on to it.§8%n%nMaps can be rotated by sneak-clicking with an empty hand. %nMaps can be removed by right clicking with a screw gun.
 
 # Quest.2405 - Stone of the Skies
 lostera.quest2405.name=Stone of the Skies
@@ -11939,7 +11939,7 @@ lostera.quest2973.desc=The Bottler, as the name suggests, fills Capsules, Tin Ca
 
 # Quest.2974 - You've got Mail!
 lostera.quest2974.name=You've got Mail!
-lostera.quest2974.desc=The Mailbox is used to ship and receive letters and parcels from other players: %n%n§lTo send mail you need a Letter and Stamps:§r%n%nBy opening a blank letter you can type the name of the player you wish to address it to, write them message and even attach some items with it.%n%nStamps are required to send a letter.%nFor a Letter with no attachments, a single Stamp (1n) is sufficient. %n%n§6Every slot taken up in the Letter will require an extra Stamp (1n). §r%n%n§8%nTo send a Letter, right-click his a Mailbox with the Letter at hand. %n%nTo receive mail you need to own a Mailbox.
+lostera.quest2974.desc=The Mailbox is used to ship and receive letters and parcels from other players. %n%n§lTo send mail you need a Letter and Stamps:§r%n%nBy opening a blank letter you can type the name of the player you wish to address it to, write them message and even attach some items with it.%n%nStamps are required to send letters.%n%n§6In addition, every slot taken up in the Letter requires an additional Stamp (1n).§r%n§8For a Letter with no attachments, a single Stamp (1n) is sufficient.%n%nTo send a Letter, right-click his a Mailbox with the Letter at hand. %n%n§8To receive mail you need to own a Mailbox.
 
 # Quest.2975 - Setting up shop...
 lostera.quest2975.name=Setting up shop...
@@ -11947,7 +11947,7 @@ lostera.quest2975.desc=Players can set-up Trade Stations to automatically trade 
 
 # Quest.2976 - Mail Order Catalogue
 lostera.quest2976.name=Mail Order Catalogue
-lostera.quest2976.desc=Use the mail order catalogue to browse through all the trade stations available in the world. %n%n§8Clicking 'Use' will save the station's address and automatically fill it in the next time you open a letter for writing.
+lostera.quest2976.desc=The Mail Order Catalogue allows one to browse through all the offers available in every trade stations across the world. %n%n§8Clicking 'Use' on an offer will save the station's details and automatically fill it in the next time you open a letter for writing.
 
 # Quest.2977 - Rain Tank
 lostera.quest2977.name=Rain Tank
@@ -11999,7 +11999,7 @@ lostera.quest2988.desc=Is the Multifarm not as efficient as you'd like it to be?
 
 # Quest.2989 - Stamps
 lostera.quest2989.name=Stamps
-lostera.quest2989.desc=The Stamp is used to ship letters with the §6Mailbox §ror the§9 Trade Station§r. %n%nThe higher the value of the stamp, the more items that can be attached to a letter. %n%n§bA single 1n stamp is sufficient to send a letter containing only text. §r%n%nItems can also be attached to a letter but will require an additional 1n stamp credit for every item slot used.
+lostera.quest2989.desc=The Stamp is used to ship letters with the §6Mailbox §ror the§9 Trade Station§r. %n%nThe higher the value of the stamp, the more items that can be attached to a letter. %n%n§bA single 1n stamp is sufficient to send a letter containing just text. §r%n%nItems can also be attached to a letter but will require an additional 1n stamp credit for every item slot used.
 
 # Quest.2990 - Arboretum
 lostera.quest2990.name=Arboretum
@@ -12547,7 +12547,7 @@ lostera.quest3125.desc=The Trapdoors are a §6Mechanism Component§r.%n%nMost Tr
 
 # Quest.3126 - Guards! Guards!
 lostera.quest3126.name=Guards! Guards!
-lostera.quest3126.desc=Golems are the perfect servants to keep out unwanted intruders off your property.%n%nThese will target any hostile creatures in the vicinity and fight for you.%n%nThey are given life by assembling their parts in the appropriate pattern and given a §6pumpkin§r head.%n%nGolems comes in 2 flavours:%n%n§b§lSnow Golem:§r%n%nCheap golems that throws snowballs at enemies.%nThese are quite delicate at §c4 hearts§r and are susceptible to melting from heat and rain.%n%nMade out of §bsnow blocks§r and a §6pumpkin§r:%n§6▉§b%n▉%n▉§r%n%n%n§9§lIron Golem:§r%n%nSturdy golems that deals significant damage and sends enemies flying.%nVery resilient at §c50 hearts§r, they can even be healed using iron ingots§8 (heals for 12.5 hearts)§r.%n%nMade out of §9iron blocks§r and a §6pumpkin§r:%n§6  ▉§9%n▉▉▉%n  ▉ 
+lostera.quest3126.desc=Golems are the perfect servants to keep out unwanted intruders off your property, slaying any hostile creatures in the vicinity in your name.%n%nThey are given life by building them up in the appropriate pattern and given a §6pumpkin§r head.%n%nGolems comes in 2 flavours:%n%n§b§lSnow Golem:§r%n%nCheap golems that throws snowballs at enemies.%nThese are quite delicate at §c4 hearts§r and are susceptible to melting from heat and rain.%n%nMade out of §bsnow blocks§r and a §6pumpkin§r:%n§6▉§b%n▉%n▉§r%n%n%n§9§lIron Golem:§r%n%nSturdy golems that deals significant damage and sends enemies flying.%nVery resilient at §c50 hearts§r, they can even be healed using iron ingots§8 (heals for 12.5 hearts)§r.%n%nMade out of §9iron blocks§r and a §6pumpkin§r:%n§6  ▉§9%n▉▉▉%n  ▉ 
 
 # Quest.3127 - §6¬§r Forged in Fire
 lostera.quest3127.name=§6¬§r Forged in Fire
@@ -12779,7 +12779,7 @@ lostera.quest3183.desc=The Carrier Robot is designed to transfer items between i
 
 # Quest.3184 - Fireworks
 lostera.quest3184.name=Fireworks
-lostera.quest3184.desc=Fireworks are flying rockets that detonate §bFirework Stars§r into pretty lightworks.%n%nAll Firework Rockets and Stars are made at a §nCrafting Table§r.%n%nPaper can be combined with the following components to customize your Fireworks Rockets:%n%n§l§nRocket Components:%n%n§r§9Gunpowder§r §7(Max 3)§r - The propulsion fuel defining how high the rocket flies.%n§5Firework Star§r§7 (Max 7)§r -  The explosive responsible for creating the aesthetic lightworks.%n%n%n§l§nStar Component:§r%n%nThe base Firework Star is made by simply combining §7§lGunpowder§r with §7§lany Dye§r but can be further personalized with the following components:%n%n§nShape Effects:%n%n§cFire Charge§r - Larger Explosion%n§6Gold Nugget§r - Star Shaped Explosion%n§dFeather§r - Burst Shaped Explosion%n§aHead§r - Creeper Faced Explosion%n%n§nExplosion Effects:§r%n%n§eGlowstone§r - Twinkle Effect%n§bDiamond§r - Trailing Effect%n%nA finished Firework Star can combined with another Dye to slowly fade to that color upon explosion. 
+lostera.quest3184.desc=Fireworks are flying rockets that detonate §bFirework Stars§r into pretty lightworks.%n%nBoth Firework Rockets and Stars are made at a Crafting Table.%n%nPaper can be combined with the following components to customize your Fireworks Rockets:%n%n§l§nRocket Components:%n%n§r§9Gunpowder§r §7(Max 3)§r - The propulsion fuel defining how high the rocket flies.%n§5Firework Star§r§7 (Max 7)§r -  The explosive responsible for defining the color and behaviour of its lightworks.%n%n%n§l§nStar Component:§r%n%nThe base Firework Star is made by simply combining §7§lGunpowder§r with §7§lany Dye§r but can be further personalized with the following components:%n%n§nShape Effects:%n%n§cFire Charge§r - Larger Explosion%n§6Gold Nugget§r - Star Shaped Explosion%n§dFeather§r - Burst Shaped Explosion%n§aHead§r - Creeper Faced Explosion%n%n§nExplosion Effects:§r%n%n§eGlowstone§r - Twinkle Effect%n§bDiamond§r - Trailing Effect%n%nA finished Firework Star can combined with another Dye to slowly fade to that color upon explosion. 
 
 # Quest.3185 - Tank Robot
 lostera.quest3185.name=Tank Robot
@@ -13327,7 +13327,7 @@ lostera.quest3320.desc=One of the main problems with managing Flora is that it c
 
 # Quest.3321 - Hungry for Knowledge
 lostera.quest3321.name=Hungry for Knowledge
-lostera.quest3321.desc=The forbidden Eldritch Arts is the most perverse branch of magic capable of corrupting their user's mind.%n%nEven so, there are many who pursue it to transcend their mortal limitations and control the fabric of reality.%n%n§5This type of knowledge will seek you out on its own, presenting itself at your front door.§r%n%nYou must inherit it by feasting on the "intellect" of those who delved too far into the arts and payed the ultimate price. 
+lostera.quest3321.desc=The forbidden Eldritch Arts is the most perverse branch of magic, capable of corrupting even their user's mind.%n%nEven so, there are many who pursue it to transcend their mortal limitations and control the fabric of reality.%n%n§5This type of knowledge will seek you out on its own, presenting itself at your front door.§r%n%nIt is inherited it by feasting on the "intellect" of those who gazed too deep into the arts and payed the ultimate price for it. 
 
 # Quest.3322 - High-Density Polyethylene
 lostera.quest3322.name=High-Density Polyethylene
@@ -13615,7 +13615,7 @@ lostera.quest3392.desc=These are furnaces that are more fuel efficient and faste
 
 # Quest.3393 - Organic Recycling
 lostera.quest3393.name=Organic Recycling
-lostera.quest3393.desc=The Composter enables you to recycle food and plants into §dBone Meal§r.%n%nItems are added to the Composter have a chance to add 1 layer of compost to it.%n%nOnce the Composter is completely full with compost, Bone Meal can be extracted via right click.
+lostera.quest3393.desc=The Composter enables you to recycle food and plants into §dBone Meal§r.%n%nItems are added to the Composter have a chance to add 1 layer of compost to it.%n%nOnce the Composter is completely full, Bone Meal can be extracted via right click.
 
 # Quest.3394 - §cHostile Habitat:§r Snowy
 lostera.quest3394.name=§cHostile Habitat:§r Snowy
@@ -13639,7 +13639,7 @@ lostera.quest3398.desc=The Omega Chamber is an important infrastructure to activ
 
 # Quest.3399 - Using the Questbook
 lostera.quest3399.name=Using the Questbook
-lostera.quest3399.desc=The Questbook is your trusty guide to everything this world has to offer and more.%n%nAs you progress, more and more chapters will dynamically unlock based on the gameplay choices and will even reward you for achieving major milestones.%n%nThere is no single progression path to follow or restrictions to how many questlines you can complete.%n%n§6Make your path unique, mix and match questlines to your preferences and forge your own signature style!§r%n%n%nShould you lose the book, you can always make another one to get back to where you left off.%n%nTip: you can also always access the Questbook remotely with " §6`§r " hotkey.
+lostera.quest3399.desc=The Questbook is your trusty guide to everything this world has to offer and more.%n%nAs you progress, more and more chapters will dynamically unlock based on your gameplay choices rewarding you for achieving major milestones.%n%nThere is no single progression path to follow or restrictions on how many questlines you can complete.%n%n§6Make your path unique, mix and match questlines to your preferences and forge your own signature style!§r%n%n%nShould you lose the book, you can always make another one to get back to where you left off.%n%nTip: you can also always access the Questbook remotely with " §6`§r " hotkey.
 
 # Quest.3400 - Air Quality
 lostera.quest3400.name=Air Quality
